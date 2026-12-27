@@ -1,530 +1,283 @@
 <!doctype html>
-<html lang="en">
+<html lang="es" data-bs-theme="dark">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#10141c">
+    <meta name="description" content="Alejandro González Venegas, docente técnico de FP y FPE especialista en programación. Desarrollo de software, proyectos prácticos y aprendizaje haciendo.">
     <link rel="icon" href="./images/favicon-32x32.png">
-    <meta http-equiv=“Pragma” content=”no-cache”>
-    <meta http-equiv=“Expires” content=”-1″>
-    <meta http-equiv=“CACHE-CONTROL” content=”NO-CACHE”>
-    <!-- CSS Stylesheets -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="css/master.css">
     <link rel="stylesheet" href="css/nav.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.0/css/all.css"
-        integrity="sha384-lZN37f5QGtY3VHgisS14W3ExzMWZxybE1SJSEsQp9S+oqd12jhcu+A56Ebc1zFSJ" crossorigin="anonymous">
-
-
-    <title>Alejandro Gonzalez - Especialista en IA y Big Data. Docente de Informática. Desarrollador de Software.</title>
+    <script src="js/main.js" defer></script>
+    <script src="js/nav.js" defer></script>
+    <title>Alejandro González Venegas | Docente técnico de Programación</title>
 </head>
 
-<body>
+<body id="top-of-document">
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
 
-    <a name="top-of-document"></a>
-
-    <!-- floating scroll to top navigator -->
-
-    <div class="to-top-navigator">
-
-        <div class="to-top-cloud" aria-label="Ir al inicio" aria-hidden="true">
-            <a href="javascript:scrollToAnchor('top-of-document')" data-toggle="tooltip" data-placement="left"
-                title="Ir al inicio" onclick="javascript:toolTipReset()"><i class="fas fa-plane-departure"></i></a>
-        </div>
-
-        <div>
-            <a href="javascript:scrollToPreviousSection()">
-                <span class="tcon-indicator" aria-label="Prev section" aria-hidden="true" data-toggle="tooltip"
-                    data-placement="left" title="Arriba" onclick="javascript:toolTipReset()">
-                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" class="tcon-svgchevron" viewBox="0 0 30 58">
-                        <path class="a1" d="M3,13l13-10l13,10"></path>
-                        <path class="a2" d="M3,33l13-10l13,10"></path>
-                        <path class="a3" d="M3,53l13-10l13,10"></path>
-                    </svg>
-                </span>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#bio">
+                <span class="brand-mark" aria-hidden="true">ag<span>.</span></span>
+                <span class="brand-name">Alejandro González<span>Docente &amp; desarrollador</span></span>
+                <span class="visually-hidden"> · Volver al inicio</span>
             </a>
+            <nav class="main-nav" aria-label="Navegación principal">
+                <a href="#bio" aria-current="location">Inicio</a>
+                <a href="#docencia">Docencia</a>
+                <a href="#portfolio">Proyectos</a>
+                <a href="#career-highlights">Trayectoria</a>
+                <a href="#contact">Contacto</a>
+            </nav>
         </div>
+    </header>
 
-    </div>
-
-    <!-- floating section indicators -->
-
-    <div class="section-indicators-block">
-
-        <div class="section-indicator">
-            <a id="bio-section-indicator" href="#" data-toggle="tooltip" data-placement="left" title="Inicio"
-                onclick="javascript:toolTipReset()"><i class="fas fa-circle"></i></a>
-        </div>
-
-        <div class="section-indicator">
-            <a id="portfolio-section-indicator" href="javascript:scrollToAnchor('portfolio');" data-toggle="tooltip"
-                data-placement="left" title="Porfolio" onclick="javascript:toolTipReset()"><i
-                    class="far fa-circle"></i></a>
-        </div>
-
-        <div class="section-indicator">
-            <a id="skill-summary-section-indicator" href="javascript:scrollToAnchor('skill-summary');"
-                data-toggle="tooltip" data-placement="left" title="Habilidades" onclick="javascript:toolTipReset()"><i
-                    class="far fa-circle"></i></a>
-        </div>
-
-        <div class="section-indicator">
-            <a id="career-highlights-section-indicator" href="javascript:scrollToAnchor('career-highlights');"
-                data-toggle="tooltip" data-placement="left" title="Experiencia" onclick="javascript:toolTipReset()"><i
-                    class="far fa-circle"></i></a>
-        </div>
-
-        <div class="section-indicator">
-            <a id="education-section-indicator" href="javascript:scrollToAnchor('education');" data-toggle="tooltip"
-                data-placement="left" title="Formacion" onclick="javascript:toolTipReset()"><i
-                    class="far fa-circle"></i></a>
-        </div>
-
-        <div class="section-indicator">
-            <a id="contact-section-indicator" href="javascript:scrollToAnchor('contact');" data-toggle="tooltip"
-                data-placement="left" title="Contacto" onclick="javascript:toolTipReset()"><i
-                    class="far fa-circle"></i></a>
-        </div>
-
-    </div>
-
-    <!-- floating scroll down inviter -->
-
-    <div class="scroll-down-navigator">
-
-        <div>
-            <a href="javascript:scrollToNextSection()" data-toggle="tooltip" data-placement="left" title="Abajo"
-                onclick="javascript:toolTipReset()">
-                <span class="tcon-indicator" aria-label="Scroll down" aria-hidden="true">
-                    <svg version="1.1" xmlns="http://www.w3.org/2000/svg" class="tcon-svgchevron" viewBox="0 0 30 58">
-                        <path class="a3" d="M3,3l13,10l13-10"></path>
-                        <path class="a2" d="M3,23l13,10l13-10"></path>
-                        <path class="a1" d="M3,43l13,10l13-10"></path>
-                    </svg>
-                </span>
-            </a>
-        </div>
-
-        <div class="scroll-down-plane" aria-label="Descend to the bottom!" aria-hidden="true">
-            <a href="javascript:scrollToAnchor('bottom-of-document')" data-toggle="tooltip" data-placement="left"
-                title="Ir al final" onclick="javascript:toolTipReset()"><i class="fas fa-plane-arrival"></i></a>
-        </div>
-
-    </div>
-
-    <!-- end of navigation bar -->
-
-    <div id="toggle-dark-mode" class="toggle-dark-mode">
-        <div class="form-check form-switch">
-            <input class="form-check-input" type="checkbox" id="toggle-dark-mode">
-            <label class="form-check-label" for="toggle-dark-mode">
-                <p class="page-subtitle.dark-mode">Modo claro</p>
-            </label>
-        </div>
-    </div>
-
-    <a name="bio"></a>
-    <div id="bio" class="container section-visual-boundry">
-        <div class="row justify-content-center">
-            <div class="hero-div col-8 col-sm-4 col-md-4">
-                <img class="hero" src="./images/AGV_Foto_CV.jpg" alt="portrait" />
+    <main id="contenido" tabindex="-1">
+        <section id="bio" class="hero-section section-anchor" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="row align-items-center gy-5 gx-lg-5">
+                    <div class="col-lg-7 hero-copy">
+                        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Docencia técnica · FP &amp; FPE</p>
+                        <h1 id="hero-title">Programar se aprende <span>programando.</span></h1>
+                        <p class="hero-name">Soy Alejandro González Venegas.</p>
+                        <p class="hero-description">Docente técnico especialista en programación y desarrollador de software.
+                            Convierto conceptos en proyectos para que el alumnado aprenda a construir, entender y mejorar sus propias aplicaciones.</p>
+                        <div class="hero-actions">
+                            <a class="btn btn-primary" href="#docencia">Mi enfoque docente <span aria-hidden="true">↗</span></a>
+                            <a class="btn btn-outline-light" href="#portfolio">Explorar proyectos <span aria-hidden="true">↓</span></a>
+                        </div>
+                        <div class="hero-context" role="group" aria-label="Ámbitos de trabajo">
+                            <span>Madrid</span><span>DAM · DAW · ASIR · SMR</span><span>Docencia desde 2024</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="portrait-card">
+                            <div class="portrait-topline"><span>El código, al aula.</span><span aria-hidden="true">&lt;/&gt;</span></div>
+                            <img class="portrait" src="./images/AGV_Foto_CV.jpg" alt="Alejandro González Venegas, docente técnico de programación" width="640" height="720" fetchpriority="high">
+                            <div class="portrait-caption">
+                                <span class="status-dot" aria-hidden="true"></span>
+                                <div><strong>Enseñar. Crear. Seguir aprendiendo.</strong><span>Desarrollo de software con propósito educativo.</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="specialties-strip" role="group" aria-label="Especialidades técnicas">
+                    <span class="strip-label">Del fundamento al proyecto</span>
+                    <span>Java &amp; Python</span><span>Kotlin &amp; Android</span><span>C# &amp; .NET</span><span>Web &amp; datos</span>
+                </div>
             </div>
-            <div class="col-12 col-sm-8 col-md-8">
-                <p class="page-title">Alejandro Gonzalez</p>
-                <p class="page-subtitle">Especialista en IA y Big Data. Docente de Informática. Desarrollador de Software.</p>
-                <ul>
-                    <li>Estudiante de Máster en Inteligencia Artificial y Big Data.</li>
-                    <li>Experiencia como docente y tutor en FP reglada (DAM, DAW y ASIR) desde 2024.</li>
-                    <li>Experiencia en entorno <i>startup</i> durante mis prácticas del Grado Superior.</li>
-                    <li>Desarrollador de software en el ámbito académico: proyectos guiados para estudiantes (.NET,
-                        Android nativo, PHP), Python y C.</li>
-                </ul>
+        </section>
+
+        <section id="docencia" class="section-block section-anchor" aria-labelledby="teaching-title">
+            <div class="container">
+                <div class="section-intro">
+                    <div><p class="eyebrow">01 / Docencia</p><h2 id="teaching-title">Menos diapositivas.<br><span class="muted-heading">Más manos en el código.</span></h2></div>
+                    <p>Desarrollo prototipos propios como base para las clases, las prácticas y las pruebas técnicas.
+                        La tecnología se entiende mejor cuando hay algo real que resolver.</p>
+                </div>
+                <div id="skill-summary" class="row g-4 section-anchor">
+                    <div class="col-md-6 col-xl-4">
+                        <article class="area-card h-100">
+                            <span class="card-symbol" aria-hidden="true">&lt;/&gt;</span>
+                            <h3>Programación y software</h3>
+                            <p>Lógica, orientación a objetos, desarrollo de interfaces y programación de servicios y procesos. Comprender el porqué, no solo conseguir que funcione.</p>
+                            <ul class="tag-list" aria-label="Tecnologías de programación"><li>Java</li><li>Python</li><li>C# / .NET</li><li>C</li></ul>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="area-card h-100">
+                            <span class="card-symbol" aria-hidden="true">{ }</span>
+                            <h3>Aplicaciones y datos</h3>
+                            <p>Desarrollo móvil nativo, aplicaciones web y acceso a datos. Conectar interfaces, lógica de negocio y persistencia en un mismo proyecto.</p>
+                            <ul class="tag-list" aria-label="Tecnologías de aplicaciones"><li>Kotlin</li><li>Compose</li><li>Spring</li><li>Flask</li><li>SQL</li></ul>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="area-card h-100">
+                            <span class="card-symbol" aria-hidden="true">&gt;_</span>
+                            <h3>Sistemas y entorno profesional</h3>
+                            <p>Administración de sistemas, servicios en red, virtualización y despliegue. El contexto que necesita una aplicación más allá del IDE.</p>
+                            <ul class="tag-list" aria-label="Herramientas de sistemas"><li>Linux</li><li>Bash</li><li>Git</li><li>Docker</li><li>Cloud</li></ul>
+                        </article>
+                    </div>
+                </div>
+                <div class="method-panel">
+                    <div class="method-heading"><p class="eyebrow">Cómo trabajo</p><h3>Del «no lo entiendo»<br>al «lo he construido».</h3></div>
+                    <ol class="method-steps">
+                        <li><span class="step-number" aria-hidden="true">01</span><div><h4>Un problema concreto</h4><p>Un prototipo y un objetivo práctico para dar sentido a los conceptos.</p></div></li>
+                        <li><span class="step-number" aria-hidden="true">02</span><div><h4>Código que se puede explorar</h4><p>Implementar, probar y depurar para comprender las decisiones técnicas.</p></div></li>
+                        <li><span class="step-number" aria-hidden="true">03</span><div><h4>Autonomía para ir más allá</h4><p>Documentación, autoaprendizaje y acompañamiento en proyectos finales y prácticas en empresa.</p></div></li>
+                    </ol>
+                </div>
             </div>
+        </section>
 
-            <hr class=" hr-separator" />
-
-            <a name="contact"></a>
-            <p id="contact" class="section-heading section-visual-boundry">Contacto</p>
-
-            <p class="section-small-heading">Email: <a href="mailto:agonzalez.venegas@outlook.com" class="link"
-                    data-toggle="tooltip" data-placement="bottom" title="Envíame un email"
-                    onclick="javascript:toolTipReset()">agonzalez.venegas@outlook.com</a></p>
-            <p class="section-small-heading">LinkedIn: <a href="https://linkedin.com/in/alejandro-gonzalez-venegas"
-                    class="link" target="_blank" data-toggle="tooltip" data-placement="bottom"
-                    title="Mi perfil en LinkedIn" onclick="javascript:toolTipReset()"">Alejandro Gonzalez Venegas</a></p>
-
-            <hr class="hr-separator" />
-
-            <a name="portfolio"></a>
-            <p id="portfolio" class="section-heading section-visual-boundry">Proyectos</p>
-
-            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/androidbooklist.jpg" class="card-img-top" alt="App lista de lectura">
-                        <div class="card-body">
-                            <h5 class="card-title">Lista de lectura</h5>
-                            <p class="card-text">Prototipo de app de Biblioteca Virtual en Android nativo (Kotlin +
-                                JetPack Compose). Patrón MVC, persistencia con Room.</p>
-                            <a href="https://github.com/Metalex84/AndroidBooklist" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
+        <section id="portfolio" class="section-block projects-section section-anchor" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-intro">
+                    <div><p class="eyebrow">02 / Código abierto, aprendizaje real</p><h2 id="projects-title">Proyectos con<br><span class="muted-heading">mucho que enseñar.</span></h2></div>
+                    <p>Una selección de mi trabajo como desarrollador: prototipos educativos y proyectos que permiten llevar los fundamentos a la práctica.</p>
+                </div>
+                <article class="featured-project">
+                    <div class="api-visual" role="img" aria-label="Arquitectura por capas: una petición GET a /api/products pasa por Controller, Service y Repository hasta PostgreSQL">
+                        <div class="visual-toolbar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>orders-api / arquitectura</span></div>
+                        <div class="api-flow"><span class="api-method">GET /api/products</span><strong>Controller</strong><span aria-hidden="true">↓</span><strong>Service</strong><span aria-hidden="true">↓</span><strong>Repository</strong><span aria-hidden="true">↓</span><span class="database-node">PostgreSQL</span></div>
+                        <span class="visual-caption">Una petición. Todas las capas.</span>
+                    </div>
+                    <div class="featured-copy">
+                        <p class="eyebrow">Backend · Acceso a datos</p>
+                        <h3>Orders API</h3>
+                        <p>API REST para gestionar usuarios, productos y pedidos, con Java 21, Spring Boot y PostgreSQL. Una implementación documentada para explorar el desarrollo backend.</p>
+                        <p class="learning-note"><strong>Qué permite trabajar</strong> Arquitectura por capas, relaciones entre entidades, persistencia con JPA y operaciones CRUD.</p>
+                        <ul class="tag-list" aria-label="Tecnologías de Orders API"><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li><li>Maven</li></ul>
+                        <a class="text-link" href="https://github.com/Metalex84/API_REST_Spring_Java_Sample" target="_blank" rel="noopener noreferrer">Explorar el código <span aria-hidden="true">↗</span><span class="visually-hidden"> de Orders API en GitHub (nueva pestaña)</span></a>
+                    </div>
+                </article>
+                <div class="row g-4 project-grid">
+                    <div class="col-md-6 col-xl-4">
+                        <article class="project-card h-100">
+                            <div class="project-image"><img src="./images/androidbooklist.jpg" alt="Interfaz de la aplicación Android de lista de lectura" width="640" height="400" loading="lazy"></div>
+                            <div class="project-body"><p class="project-category">Desarrollo móvil</p><h3>Android Booklist</h3>
+                                <p>Una biblioteca personal para consultar libros, filtrarlos y gestionar una lista de lectura.</p>
+                                <p class="learning-note"><strong>Para aprender</strong> Interfaces declarativas, manejo de JSON y flujos de interacción en Android.</p>
+                                <ul class="tag-list" aria-label="Tecnologías de Android Booklist"><li>Kotlin</li><li>Jetpack Compose</li></ul>
+                                <a class="text-link" href="https://github.com/Metalex84/AndroidBooklist" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span><span class="visually-hidden"> Android Booklist en GitHub (nueva pestaña)</span></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="project-card h-100">
+                            <div class="project-image"><img src="./images/invoice.jpg" alt="Vista del prototipo de facturación TurboFactura" width="640" height="400" loading="lazy"></div>
+                            <div class="project-body"><p class="project-category">Desarrollo de interfaces</p><h3>TurboFactura</h3>
+                                <p>Un prototipo educativo de facturación para explorar el desarrollo de aplicaciones de escritorio en Windows.</p>
+                                <p class="learning-note"><strong>Para aprender</strong> Diseño de interfaces gráficas y funcionamiento de una aplicación de gestión.</p>
+                                <ul class="tag-list" aria-label="Tecnologías de TurboFactura"><li>C#</li><li>.NET</li><li>Windows</li></ul>
+                                <a class="text-link" href="https://github.com/Metalex84/TurboFactura" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span><span class="visually-hidden"> TurboFactura en GitHub (nueva pestaña)</span></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="project-card h-100">
+                            <div class="project-image"><img src="./images/PhotoFilter.jpg" alt="Ejemplo de tratamiento de imágenes del proyecto PhotoFilter" width="640" height="400" loading="lazy"></div>
+                            <div class="project-body"><p class="project-category">Fundamentos de programación</p><h3>PhotoFilter</h3>
+                                <p>Una aplicación Java para aplicar filtros de escala de grises, sepia y reflexión a imágenes.</p>
+                                <p class="learning-note"><strong>Para aprender</strong> Manipulación de píxeles, tratamiento de archivos y ejecución desde la terminal.</p>
+                                <ul class="tag-list" aria-label="Tecnologías de PhotoFilter"><li>Java</li><li>Maven</li><li>CLI</li></ul>
+                                <a class="text-link" href="https://github.com/Metalex84/PhotoFilter" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span><span class="visually-hidden"> PhotoFilter en GitHub (nueva pestaña)</span></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="project-card h-100">
+                            <div class="project-image"><img src="./images/androidbazar.png" alt="Pantallas de Android Bazar, prototipo de comercio electrónico" width="640" height="400" loading="lazy"></div>
+                            <div class="project-body"><p class="project-category">Aplicaciones móviles</p><h3>Android Bazar</h3>
+                                <p>Una simulación de comercio electrónico con catálogo, filtros y carrito de compra.</p>
+                                <p class="learning-note"><strong>Para aprender</strong> Organización de pantallas y lógica de una experiencia de compra en Android.</p>
+                                <ul class="tag-list" aria-label="Tecnologías de Android Bazar"><li>Kotlin</li><li>Jetpack Compose</li></ul>
+                                <a class="text-link" href="https://github.com/Metalex84/AndroidBazar" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span><span class="visually-hidden"> Android Bazar en GitHub (nueva pestaña)</span></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="project-card h-100">
+                            <div class="project-image"><img src="./images/qrgen.png" alt="Interfaz web del generador de códigos QR" width="640" height="400" loading="lazy"></div>
+                            <div class="project-body"><p class="project-category">Desarrollo web</p><h3>QR Generator</h3>
+                                <p>Un servicio web sencillo que transforma una URL en un código QR.</p>
+                                <p class="learning-note"><strong>Para aprender</strong> El recorrido completo entre formulario, backend y despliegue de una aplicación web.</p>
+                                <ul class="tag-list" aria-label="Tecnologías de QR Generator"><li>Python</li><li>Flask</li><li>Render</li></ul>
+                                <a class="text-link" href="https://github.com/Metalex84/qr_generate" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span><span class="visually-hidden"> QR Generator en GitHub (nueva pestaña)</span></a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4">
+                        <article class="project-card h-100">
+                            <div class="project-image"><img src="./images/minitalk.png" alt="Proyecto de comunicación entre procesos minitalk" width="640" height="400" loading="lazy"></div>
+                            <div class="project-body"><p class="project-category">Sistemas y procesos · 42 Madrid</p><h3>minitalk</h3>
+                                <p>Un cliente y un servidor de consola que se comunican mediante señales UNIX.</p>
+                                <p class="learning-note"><strong>Para aprender</strong> Comunicación entre procesos y fundamentos de programación de sistemas.</p>
+                                <ul class="tag-list" aria-label="Tecnologías de minitalk"><li>C</li><li>UNIX</li><li>IPC</li></ul>
+                                <a class="text-link" href="https://github.com/Metalex84/minitalk" target="_blank" rel="noopener noreferrer">Ver proyecto <span aria-hidden="true">↗</span><span class="visually-hidden"> minitalk en GitHub (nueva pestaña)</span></a>
+                            </div>
+                        </article>
                     </div>
                 </div>
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/androidbazar.png" class="card-img-top" alt="App e-Commerce">
-                        <div class="card-body">
-                            <h5 class="card-title">Android Bazar</h5>
-                            <p class="card-text">Prototipo de app e-Commerce en Android nativo (Kotlin + JetPack
-                                Compose). Patrón MVC, persistencia con Room.</p>
-                            <a href="https://github.com/Metalex84/AndroidBazar" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <a name="pfc"></a>
-                        <img src="./images/linkaut.png" class="card-img-top" alt="LinkedIn Automator">
-                        <div class="card-body">
-                            <h5 class="card-title">LinkedIn Automator</h5>
-                            <p class="card-text">Bot Scrapper de LinkedIn con interfaz web (Python + Selenium + Flask)
-                                para visitar perfiles y añadir contactos. Pensado para automatización de tareas de
-                                marketing digital.</p>
-                            <a href="https://github.com/Metalex84/linkedin_automator" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/PhotoFilter.jpg" class="card-img-top" alt="PhotoFilter">
-                        <div class="card-body">
-                            <h5 class="card-title">PhotoFilter</h5>
-                            <p class="card-text">Aplicación de escritorio que permite aplicar filtros básicos a imágenes
-                                manipulando los valores RGB de los píxeles. Codificada en Java Swing y compilada con
-                                Maven.</p>
-                            <a href="https://github.com/Metalex84/PhotoFilter" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/y2m.jpg" class="card-img-top" alt="Youtube2MP3">
-                        <div class="card-body">
-                            <h5 class="card-title">Youtube2MP3</h5>
-                            <p class="card-text">Un experimento de <i>vibe-coding</i> y aún en desarrollo. Extrae el
-                                audio de vídeos de YouTube y lo guarda en archivos MP3. Está escrita en Python, cuenta
-                                con versión CLI y Web y se facilita el despliegue a través de Docker. Como uso docente,
-                                sirve para explicar programación multihilo y manejo de contenedores.</p>
-                            <a href="https://github.com/Metalex84/YouTube2MP3" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/invoice.jpg" class="card-img-top" alt="TurboFactura">
-                        <div class="card-body">
-                            <h5 class="card-title">TurboFactura</h5>
-                            <p class="card-text">Un prototipo de software de facturación. Es una aplicación .NET para
-                                Windows codificada en C#. Sirve como apoyo docente en el diseño de interfaces gráficas
-                                en entornos de escritorio.</p>
-                            <a href="https://github.com/Metalex84/TurboFactura" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/qrgen.png" class="card-img-top" alt="QR Generator">
-                        <div class="card-body">
-                            <h5 class="card-title">QR Generator</h5>
-                            <p class="card-text">Un servicio web que genera codigos QR a partir de una URL. Hecho en
-                                Python + Flask y desplegado en producción sobre Render como ejemplo de aplicación
-                                FullStack sencilla.</p>
-                            <a href="https://github.com/Metalex84/qr_generate" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                            <a href="https://qr-generate-omcy.onrender.com/" target="_blank"
-                                class="btn btn-primary">Pruébalo</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/ft_printf.png" class="card-img-top" alt="printf">
-                        <div class="card-body">
-                            <h5 class="card-title">printf</h5>
-                            <p class="card-text">Réplica de implementación propia de la función "printf" del estándar de
-                                C, que realicé durante mi etapa en <strong>42 Madrid</strong>. Haciéndolo, aprendí el
-                                concepto de las <strong>funciones variádicas</strong> y la salida estándar con distintos
-                                formatos.</p>
-                            <a href="https://github.com/Metalex84/ft_printf" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col bm-2">
-                    <div class="card h-100">
-                        <img src="./images/minitalk.png" class="card-img-top" alt="minitalk">
-                        <div class="card-body">
-                            <h5 class="card-title">minitalk</h5>
-                            <p class="card-text">Aplicación doble de consola escrita en C. Implementa una comunicación
-                                cliente - servidor, también realizado durante mi etapa en <strong>42 Madrid</strong>. Me
-                                sirvió para profundizar en las señales UNIX y la comunicación entre procesos.</p>
-                            <a href="https://github.com/Metalex84/minitalk" target="_blank"
-                                class="btn btn-primary">Página del proyecto en GitHub</a>
-                        </div>
-                    </div>
-                </div>
-
-
+                <div class="more-projects"><p>Más proyectos, experimentos y código en abierto.</p><a class="btn btn-outline-light" href="https://github.com/Metalex84" target="_blank" rel="noopener noreferrer">Mi GitHub <span aria-hidden="true">↗</span><span class="visually-hidden"> (nueva pestaña)</span></a></div>
             </div>
+        </section>
 
-            <hr class="hr-separator" />
+        <section id="career-highlights" class="section-block section-anchor" aria-labelledby="experience-title">
+            <div class="container">
+                <div class="section-intro">
+                    <div><p class="eyebrow">03 / Trayectoria</p><h2 id="experience-title">Experiencia técnica.<br><span class="muted-heading">Vocación docente.</span></h2></div>
+                    <p>Del desarrollo de software al aula, con una trayectoria previa en el sector IT que aporta contexto profesional a la formación.</p>
+                </div>
+                <div class="experience-layout">
+                    <div class="timeline">
+                        <article class="timeline-item">
+                            <p class="timeline-date">2026 — Actualidad <span class="current-badge">Actual</span></p>
+                            <h3>Docente adjunto de FP</h3><p class="organization">CampusFP · Madrid</p>
+                            <p>Docencia presencial en ASIR y SMR: Servicios en Red, Administración de Sistemas Operativos, Sistemas Operativos en Red, Aplicaciones Web y Virtualización de Sistemas.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <p class="timeline-date">2024 — 2026</p>
+                            <h3>Docente técnico de Desarrollo de Software</h3><p class="organization">Linkia FP · Madrid</p>
+                            <p>Módulos de DAM, DAW y ASIR: programación móvil, interfaces, acceso a datos, servicios y procesos, aplicaciones web y fundamentos de cloud, entre otros.</p>
+                            <p>Tutorización de proyectos finales y seguimiento de prácticas en empresa (FCT y FFE), con énfasis en la autonomía y el autoaprendizaje.</p>
+                        </article>
+                        <article class="timeline-item">
+                            <p class="timeline-date">2024</p>
+                            <h3>Desarrollador web en prácticas</h3><p class="organization">Horeca Rentable · Las Rozas, Madrid</p>
+                            <p>Desarrollo de una aplicación web interna para el equipo comercial, mantenimiento de la plataforma y apoyo en la migración del correo corporativo y el posicionamiento SEO.</p>
+                        </article>
+                    </div>
+                    <aside class="background-card" aria-labelledby="background-title">
+                        <span class="card-symbol" aria-hidden="true">↗</span>
+                        <h3 id="background-title">La tecnología no vive aislada.</h3>
+                        <p>Mi experiencia en el sector IT incluye compras, gestión de producto y desarrollo de negocio. Esa visión me ayuda a conectar las decisiones técnicas con necesidades reales.</p>
+                        <p>La redacción de contenidos también forma parte de mi recorrido: explicar con claridad es tan importante como dominar una herramienta.</p>
+                        <a class="text-link" href="https://www.linkedin.com/in/alejandro-gonzalez-venegas" target="_blank" rel="noopener noreferrer">Trayectoria completa en LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden"> (nueva pestaña)</span></a>
+                    </aside>
+                </div>
 
-            <a name="skill-summary"></a>
-            <p id="skill-summary" class="section-heading section-visual-boundry">Stack tecnológico</p>
+                <div id="education" class="education-block section-anchor">
+                    <div class="education-heading"><p class="eyebrow">Formación y actualización</p><h3>Seguir aprendiendo<br>para enseñar mejor.</h3></div>
+                    <div class="education-list">
+                        <article class="education-item"><span class="education-year">En curso · desde 2026</span><h4>Grado en Ingeniería en Inteligencia Artificial</h4><p>UNED</p></article>
+                        <article class="education-item"><span class="education-year">2026</span><h4>IFCD105 · Especialista en Big Data</h4><p>Inkor Formación</p><a href="./assets/Diploma_IFCD105_BigData_AGV.pdf" target="_blank" rel="noopener noreferrer">Consultar diploma <span aria-hidden="true">↗</span><span class="visually-hidden"> de Big Data (PDF, nueva pestaña)</span></a></article>
+                        <article class="education-item"><span class="education-year">2025</span><h4>SSCE0110 · Habilitación para la docencia</h4><p>Grados A, B y C del sistema de FP · Impulso 06</p><a href="./assets/SSCE0110.pdf" target="_blank" rel="noopener noreferrer">Consultar certificados <span aria-hidden="true">↗</span><span class="visually-hidden"> SSCE0110 (PDF, nueva pestaña)</span></a></article>
+                        <article class="education-item"><span class="education-year">2022 — 2024</span><h4>Técnico Superior en Desarrollo de Aplicaciones Multiplataforma</h4><p>CESUR · Madrid</p><a href="./assets/cesur_academic_alex.pdf" target="_blank" rel="noopener noreferrer">Consultar expediente <span aria-hidden="true">↗</span><span class="visually-hidden"> de DAM (PDF, nueva pestaña)</span></a></article>
+                        <article class="education-item"><span class="education-year">2024 / 2023 / 2020</span><h4>Python, fundamentos y análisis de datos</h4><p>IBM–BeJOB · Introducción a la Programación en Python<br>Harvard Online · CS50<br>FEMXA · Business Intelligence</p><div class="certificate-links"><a href="./assets/diploma_Python.pdf" target="_blank" rel="noopener noreferrer">Python <span class="visually-hidden">(PDF, nueva pestaña)</span><span aria-hidden="true">↗</span></a><a href="https://courses.edx.org/certificates/bee730002f474fda92406d16c1fa14df" target="_blank" rel="noopener noreferrer">CS50 <span class="visually-hidden">(certificado, nueva pestaña)</span><span aria-hidden="true">↗</span></a><a href="./assets/ADGG102PO.pdf" target="_blank" rel="noopener noreferrer">BI <span class="visually-hidden">(PDF, nueva pestaña)</span><span aria-hidden="true">↗</span></a></div></article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <h3 class="section-subheading">Lenguajes de propósito general</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="Lenguajes_general"
-                    onclick="javascript:toolTipReset()">
-                    
-                    <span class="keyword-magnet">Python</span>
-                    <span class="keyword-magnet">Java</span>
-                    <span class="keyword-magnet">Kotlin (Android nativo)</span>
-                    <span class="keyword-magnet">C# (.NET)</span>
-                    <span class="keyword-magnet">C</span>
-                </p>
+        <section id="contact" class="section-block contact-section section-anchor" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="contact-panel">
+                    <div><p class="eyebrow">04 / Conectamos</p><h2 id="contact-title">¿Hablamos de<br><span>formación técnica?</span></h2>
+                        <p>Si buscas un perfil docente que conecte programación, proyectos y práctica profesional, hablemos.</p>
+                        <a class="contact-email" href="mailto:agonzalez.venegas@outlook.com">agonzalez.venegas@outlook.com <span aria-hidden="true">↗</span></a>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/alejandro-gonzalez-venegas" target="_blank" rel="noopener noreferrer"><span>LinkedIn<small>Mi perfil profesional</small></span><span aria-hidden="true">↗</span><span class="visually-hidden"> (nueva pestaña)</span></a>
+                        <a href="https://github.com/Metalex84" target="_blank" rel="noopener noreferrer"><span>GitHub<small>Proyectos y código abierto</small></span><span aria-hidden="true">↗</span><span class="visually-hidden"> (nueva pestaña)</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-                <h3 class="section-subheading">Web, marcas</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="web_marks"
-                    onclick="javascript:toolTipReset()">
-                    
-                    <span class="keyword-magnet">HTML</span>
-                    <span class="keyword-magnet">CSS</span>
-                    <span class="keyword-magnet">PHP</span>
-                    <span class="keyword-magnet">MarkDown</span>
-                </p>
-
-                <h3 class="section-subheading">Automatización y CLI</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="automation_cli" 
-                    onclick="javascript:toolTipReset()">
-
-                    <span class="keyword-magnet">Bash</span>
-                    <span class="keyword-magnet">PowerShell</span>
-                </p>
-
-                <h3 class="section-subheading">Frameworks y bibliotecas</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="frameworks_lib" 
-                    onclick="javascript:toolTipReset()">
-    
-                    <span class="keyword-magnet">Selenium</span>
-                    <span class="keyword-magnet">Flask</span>
-                    <span class="keyword-magnet">Windows Forms .NET</span>
-                    <span class="keyword-magnet">WPF .NET</span>
-                </p>
-
-                <h3 class="section-subheading">Bases de Datos</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="databases"
-                    onclick="javascript:toolTipReset()">
-
-                    <span class="keyword-magnet">SQLite</span>
-                    <span class="keyword-magnet">Room</span>
-                    <span class="keyword-magnet">MySQL</span>
-                    <span class="keyword-magnet">SQL Server</span>
-                    <span class="keyword-magnet">PostgreSQL - Supabase</span>
-                    <span class="keyword-magnet">MongoDB - Atlas</span>
-                </p>
-
-                <h3 class="section-subheading">Control de versiones y dependencias</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="version_dependencies"
-                    onclick="javascript:toolTipReset()">
-    
-                    <span class="keyword-magnet">Git</span>
-                    <span class="keyword-magnet">Makefile</span>
-                    <span class="keyword-magnet">Maven</span>
-                    <span class="keyword-magnet">Gradle</span>
-                </p>
-
-                <h3 class="section-subheading">Infraestructura y despliegue</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="infrastructure_deploy"
-                    onclick="javascript:toolTipReset()">
-
-                    <span class="keyword-magnet">Docker</span>
-                    <span class="keyword-magnet">GitHub</span>
-                    <span class="keyword-magnet">Vercel</span>
-                    <span class="keyword-magnet">Render</span>
-                    <span class="keyword-magnet">Heroku</span>
-                </p>
-
-                
-                <h3 class="section-subheading">IDE's</h3>
-                <p data-toggle="tooltip" data-placement="bottom" title="ides"
-                    onclick="javascript:toolTipReset()">
-          
-                    <span class="keyword-magnet">Android Studio</span>
-                    <span class="keyword-magnet">VS Code</span>
-                    <span class="keyword-magnet">Microsoft Visual Studio</span>
-                    <span class="keyword-magnet">Intelli-J</span>
-                    <span class="keyword-magnet">Eclipse</span>
-                </p>     
-
-            </p>
-
-
-            <hr class="hr-separator" />
-
-            <a name="career-highlights"></a>
-            <p id="career-highlights" class="section-heading section-visual-boundry">Experiencia profesional</p>
-
-            <p class="section-subheading">Docente adjunto de Formación Profesional en Campus FP (2026 - Actualidad)</p>
-            <p class="section-small-heading">Madrid</p>
-            <ul>
-                <li>
-                    Imparto módulos del grado superior ASIR y grado medio SMR de forma presencial, 
-                    como <strong>Servicios en Red</strong>, <strong>Administración de Sistemas Operativos</strong>
-                    <strong>Sistemas Operativos en Red</strong>, <strong>Aplicaciones Web</strong> y <strong>Virtualización de Sistemas </strong>.
-                </li>
-            </ul>
-
-            <p class="section-subheading">Docente de Formación Profesional en Linkia FP (2024 - 2026)</p>
-            <p class="section-small-heading">Madrid</p>
-            <ul>
-                <li>
-                    Impartí módulos de primer y segundo curso de los CFGS DAM/DAW y ASIR de forma presencial, 
-                    como <strong>Programación Multimedia y Dispositivos Móviles</strong>, <strong>Administración de Sistemas Operativos</strong>
-                    <strong>Desarrollo de Interfaces</strong>, <strong>Programación de Servicios y Procesos</strong>, <strong>Lenguajes de Marcas</strong>
-                    <strong>Acceso a Datos</strong>, <strong>Implantación de Aplicaciones Web</strong>, <strong>Sistemas de Gestión Empresarial</strong>,
-                    <strong>Programación en Python</strong>, <strong>Fundamentos de Cloud Computing</strong>, <strong>Entornos de Desarrollo</strong>.
-                </li>
-                <li>
-                    Además, <strong>tutoricé</strong> prácticas en empresa (FCT, FFE) y proyectos finales.
-                </li>
-                <li>Bajo mi tutela, mis alumnos experimentaron un crecimiento significativo en sus habilidades de desarrollo de software y pensamiento lógico.
-                    Se puede constatar fácilmente su elevado grado de autonomía y comprensión de los conceptos.
-                </li>
-                <li>
-                    Con mi trabajo diario, les inculqué la importancia del <strong>autoaprendizaje</strong>, lo cual les hace llegar mucho más lejos que los objetivos estándar de la enseñanza reglada.
-                    Todo esto se ve reforzado por la <strong>elevada calidad de los proyectos que presentaron</strong> y la madurez que alcanzaron durante su etapa formativa a mi cargo.
-                </li>
-            </ul>
-
-            <p class="section-subheading">CTO / Desarrollador (Prácticas) en entorno <i>startup</i> Horeca Rentable (2024)</p>
-            <p class="section-small-heading">Las Rozas (Madrid) - En remoto</p>
-            <ul>
-                <li>Reportando a Dirección, desarrollé íntegramente y desde cero la aplicación web <b><a
-                            href="#portfolio" class="link">LinkedIn Automator</a></b>, para uso interno del equipo de
-                    Ventas</li>
-                <li>También desempeñé el rol de CTO, encargándome del mantenimiento de la plataforma y el dominio, y gestionando todos los buzones de correo.</li>
-                <li>Realicé una migración del correo electrónico corporativo y contribuí al posicionamiento SEO del
-                    sitio web.</li>
-            </ul>
-
-            <p class="section-subheading">CopyWriter Freelance (2020 - 2022)</p>
-            <p class="section-small-heading">En remoto</p>
-            <ul>
-                <li>Creé contenido con el objetivo de proporcionar posicionamiento orgánico a los anunciantes, abordando diversas temáticas:
-                    Tecnología, Finanzas, Legal, Veterinaria, Psicología, RRHH…</li>
-                <li>Mi trabajo incluía la investigación de palabras clave, redacción de artículos optimizados y la
-                    adaptación del tono y estilo según el público objetivo.</li>
-                <li>Mi perfil docente y tecnológico se vio claramente reforzado durante esta etapa, en la que aprendí a redactar
-                    documentación técnica en distintos registros, guías paso a paso y contenidos didácticos con intención SEO.</li>
-            </ul>
-
-            <p class="section-subheading">Product Marketing Manager (2017 - 2019) en GTI (V-Valley)</p>
-            <p class="section-small-heading">San Fernando de Henares (Madrid)</p>
-            <ul>
-                
-                <li>Reportando al director de división, contribuí a la elaboración y ejecución del Plan de Marketing de Microsoft CSP.</li>
-                <li>También lideré el lanzamiento de la línea de servicios de SKYKICK a todos los niveles (operaciones, comercial y soporte).</li>
-                <li>Durante ese periodo, trabajé estrechamente con el Departamento Comercial, dirigiendo las acciones de generación de demanda a partners estratégicos.</li>
-                
-            </ul>
-
-            <hr class="hr-separator" />
-
-            <a name="education"></a>
-
-            <p id="education" class="section-heading section-visual-boundry">Formación</p>
-
-            <p class="section-subheading">UNED - Universidad Nacional de Educación a Distancia</p>
-            <p class="section-small-heading"><strong>Grado en Ingeniería en Inteligencia Artificial</strong></p>
-            <p class="section-small-heading">2026 - Actualidad</p>
-            <!--<p><a href="./assets/cesur_academic_alex.pdf" class="link" target="_blank" data-toggle="tooltip"
-                    data-placement="bottom" title="Expediente académico" onclick="javascript:toolTipReset()"">Expediente académico</a></p>-->
-
-            <p class="section-subheading">Inkor Formación</p>
-            <p class="section-small-heading"><strong>IFCD105 - Especialista en Big Data</strong></p>
-            <p class="section-small-heading">2026</p>
-            <p><a href="./assets/Diploma_IFCD105_BigData_AGV.pdf" class="link" target="_blank" data-toggle="tooltip"
-            data-placement="bottom" title="Diploma IFCD105" onclick="javascript:toolTipReset()"">Diploma IFCD105</a></p>
-            
-            <p class="section-subheading">CESUR Plaza Elíptica, Madrid</p>
-            <p class="section-small-heading"><strong>Técnico Superior - Desarrollo de Aplicaciones Multiplataforma</strong></p>
-            <p class="section-small-heading">2022 - 2024</p>
-            <p><a href="./assets/cesur_academic_alex.pdf" class="link" target="_blank" data-toggle="tooltip"
-                    data-placement="bottom" title="Expediente académico" onclick="javascript:toolTipReset()"">Expediente académico</a></p>
-
-            <p class=" section-subheading">IMPULSO 06</p>
-            <p class="section-small-heading"><strong>SSCE0110 - Habilitación para la Docencia en
-                grados A, B y C del sistema de Formación Profesional.</strong></p>
-            <p class="section-small-heading">2025</p>
-            <p><a href="./assets/SSCE0110.pdf"
-                    class="link" target="_blank" data-toggle="tooltip" data-placement="bottom"
-                    title="Certificados módulos formativos" onclick="javascript:toolTipReset()"">Certificados de los módulos formativos</a></p>
-
-            <p class=" section-subheading">FEMXA FORMACIÓN</p>
-            <p class="section-small-heading"><strong>ADGG102PO - Business Intelligence</strong></p>
-            <p class="section-small-heading">2020</p>
-            <p><a href="./assets/ADGG102PO.pdf" class="link" target="_blank" data-toggle="tooltip"
-                    data-placement="bottom" title="Diploma ADGG102PO" onclick="javascript:toolTipReset()"">Diploma ADGG102PO</a></p>
-
-            <p class=" section-subheading">IBM - BeJOB</p>
-            <p class="section-small-heading"><strong>Introducción a la Programación - Python</strong></p>
-            <p class="section-small-heading">2024</p>
-            <p><a href="./assets/diploma_Python.pdf" class="link" target="_blank" data-toggle="tooltip"
-                    data-placement="bottom" title="Diploma BeJOB" onclick="javascript:toolTipReset()"">Diploma BeJOB</a></p>
-
-            <p class=" section-subheading">Harvard Online</p>
-            <p class="section-small-heading"><strong>CS50 - Introduction to Computer Science</strong></p>
-            <p class="section-small-heading">2023</p>
-            <p><a href="https://courses.edx.org/certificates/bee730002f474fda92406d16c1fa14df" class="link"
-                    target="_blank" data-toggle="tooltip" data-placement="bottom" title="Certificado oficial EDX"
-                    onclick="javascript:toolTipReset()"">Certificado oficial EDX</a></p>
-
-  
-<hr class=" hr-separator" />
-
-                <!-- <img class="hero" src="images/footer_banner.jpg" alt="banner" /> -->
-
-                <a name="bottom-of-document"></a>
+    <footer id="bottom-of-document" class="site-footer container">
+        <p>© <span id="current-year">2026</span> Alejandro González Venegas</p>
+        <p>Docencia técnica. Código con propósito.</p>
+        <a href="#bio">Volver al inicio <span aria-hidden="true">↑</span></a>
+    </footer>
 </body>
 
-<footer>
-    <p class="copyright-text">©Alejandro Gonzalez - 2026</p>
-</footer>
-
-<!-- JQuery Scripts -->
-<script src="https://code.jquery.com/jquery-3.4.1.min.js"
-    integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-<!-- Bootstrap Scripts -->
-<script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
-    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
-    crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
-    crossorigin="anonymous"></script><!-- Our codes -->
-<script src="js/main.js"></script>
-<script src="js/nav.js"></script>
+</html>
