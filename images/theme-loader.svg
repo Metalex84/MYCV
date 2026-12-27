@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Paleta de colores de Theme Loader</title>
+  <rect width="640" height="400" rx="12" fill="#171e2a"/>
+  <rect x="80" y="58" width="480" height="284" rx="16" fill="#202b3b" stroke="#303c50" stroke-width="3"/>
+  <path d="M320 104c-82 0-148 58-148 130 0 55 42 100 94 100h28c18 0 31-16 25-32l-7-18c-5-13 5-27 19-27h32c47 0 85-35 85-78 0-41-22-75-59-96-20-12-43-19-69-19Z" fill="#171e2a" stroke="#adb8ca" stroke-width="5"/>
+  <circle cx="242" cy="190" r="16" fill="#70b7ff"/><circle cx="285" cy="151" r="16" fill="#ff7b86"/><circle cx="342" cy="151" r="16" fill="#ffcf70"/><circle cx="389" cy="190" r="16" fill="#87d6b0"/>
+  <path d="M235 278h168" stroke="#303c50" stroke-width="6" stroke-linecap="round"/>
+</svg>

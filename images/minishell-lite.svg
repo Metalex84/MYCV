@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="title">
+  <title id="title">Terminal de Minishell Lite</title>
+  <rect width="640" height="400" rx="12" fill="#171e2a"/>
+  <rect x="54" y="58" width="532" height="284" rx="14" fill="#202b3b" stroke="#303c50" stroke-width="3"/>
+  <circle cx="84" cy="88" r="7" fill="#ff7b86"/><circle cx="108" cy="88" r="7" fill="#ffcf70"/><circle cx="132" cy="88" r="7" fill="#70b7ff"/>
+  <path d="m94 154 30 24-30 24" fill="none" stroke="#70b7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <path d="M145 202h154" stroke="#f1f4fa" stroke-linecap="round" stroke-width="9"/>
+  <path d="M94 248h210" stroke="#adb8ca" stroke-linecap="round" stroke-width="7"/>
+  <path d="M94 280h126" stroke="#adb8ca" stroke-linecap="round" stroke-width="7" opacity=".65"/>
+  <rect x="94" y="307" width="12" height="20" rx="3" fill="#ff7b86"/>
+</svg>
